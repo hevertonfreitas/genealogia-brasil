@@ -6,6 +6,7 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. O aviso sobre nomes de
 
 | Fonte | O que tem e que anos cobre | Como usar | Controle |
 |---|---|---|---|
+| [Cartórios Paulistas, Arpen-SP](https://www.arpensp.org.br/cartorios-paulistas) | Diretório atual de cartórios de São Paulo, com telefone, e-mail e Código Nacional de Serventia (CNS) | Grátis. Use a busca do navegador para localizar o município. Confira o distrito e o CNS antes de perguntar ao cartório quem guarda o livro do ano desejado | Em 29/12/2026 encontrei telefone, e-mail e CNS sem login nem código. Há linhas repetidas. O endereço atual não garante a guarda de livros antigos |
 | [Acervo Digitalizado do APESP](https://web.arquivoestado.sp.gov.br/web/acervo/digitalizados), Arquivo Público do Estado de São Paulo | Maços de população, correspondências, registro de terras, livros de notas e inventários | Grátis, sem login. O portal novo ([arquivoestado.sp.gov.br](https://www.arquivoestado.sp.gov.br)) usa bloqueio para programas; os formulários diretos em `web.arquivoestado.sp.gov.br` abriram normalmente | endereço abriu em 27/12/2026; falta busca de controle com nome |
 | [Maços de População (1765 a 1866)](https://web.arquivoestado.sp.gov.br/web/digitalizado/textual/macos_populacao), APESP | Listas nominativas casa por casa, por vila e ano: nome, idade, parentesco, cor, ocupação e pessoas escravizadas | Grátis, sem login. Selecione a vila antiga (antes dos desmembramentos) e o ano. Cobre também parte do antigo Paraná (Paranaguá) | endereço abriu em 27/12/2026; falta busca de controle |
 | [Ofícios Diversos (1822 a 1921)](https://web.arquivoestado.sp.gov.br/web/digitalizado/textual/oficios_diversos), APESP | Correspondência das câmaras, juízes de paz e autoridades municipais com o governo provincial | Grátis, sem login. Bom para nomes de juízes, professores, delegados e conflitos locais | endereço abriu em 27/12/2026; falta busca de controle |
@@ -84,6 +85,12 @@ Exemplo inventado: Tiziano Jatobello, nascido por volta de 1850, chegou "lá por
 A Diocese de São Paulo foi criada em **1745** e cobria todo o território paulista atual e o Paraná até 1892. No começo do século 20 surgiram as dioceses do interior (Campinas, Botucatu, Taubaté, São Carlos e Ribeirão Preto em **1908**), seguidas de dezenas de novos desmembramentos.
 
 Por isso, um livro do século 19 de uma cidade do interior pode estar no arquivo da diocese antiga ou no Arquivo Metropolitano em São Paulo, e não na diocese criada depois. Confira a árvore de dioceses em [Catholic Hierarchy](https://catholic-hierarchy.org/country/dbr.html) e veja o passo a passo em [toponímia e desmembramentos](../metodos/19-toponimia-e-desmembramentos.md).
+
+### Paróquias da Diocese de Araçatuba
+
+O [calendário diocesano de 2021](https://diocesedearacatuba.com.br/wp-content/uploads/2021/10/CALEND%C3%81RIO-DIOCESANO-2021.pdf) traz contatos e datas de criação de paróquias. Procure o município no PDF e compare o ano do batismo com a data de criação de cada paróquia. Se a paróquia ainda não existia, pergunte a qual matriz a capela pertencia na época.
+
+Em 29/12/2026 conferi duas paróquias da mesma cidade com datas de criação diferentes. O PDF abriu de graça, sem login nem código. A capela pode ser mais antiga que a paróquia. O calendário não informa quais livros foram preservados.
 
 ### Santa Cruz das Palmeiras e Casa Branca: a quem pedir
 

@@ -104,6 +104,10 @@ Veja também [metodos/10-escravidao.md](../metodos/10-escravidao.md).
 ## Imigração
 Lista própria em [metodos/11-imigrantes.md](../metodos/11-imigrantes.md).
 
+**Como distinguir viagens de um mesmo vapor.** O índice Sobrenomes Italianos reúne referências de viagens e passageiros para o Brasil. Na [tabela do vapor Roma](https://www.sobrenomesitalianos.com.br/navios-vapores/roma), há viagens da década de 1880. Para outro navio, procure pelo nome do vapor junto de “Sobrenomes Italianos” e abra o resultado por navio. Compare a data e o porto com a matrícula da hospedaria. Na coluna **Lista**, procure **visualizar** e confira os nomes no documento.
+
+Em 29/12/2026 consultei a tabela gratuitamente, sem login nem código. Encontrei várias viagens de um mesmo navio, algumas marcadas **Sem Lista**. Isso indica que falta o link ali. Há datas inconsistentes, e a matrícula na hospedaria pode ocorrer dias depois do desembarque.
+
 ## Quem pesquisa genealogia no Brasil
 
 | Quem | O que oferece | Situação |
